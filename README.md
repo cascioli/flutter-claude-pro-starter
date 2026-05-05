@@ -177,6 +177,16 @@ The skills do most of the heavy lifting. Don't ask Claude "create a new feature 
 
 ---
 
+## Contributing
+
+We welcome and appreciate contributions from the community! Whether you want to fix a bug, improve the documentation, or propose a new feature, your help makes **ClauDart Pro** better.
+
+Because this template is highly opinionated and prioritizes security, we enforce strict architectural guidelines and a **Developer Certificate of Origin (DCO)** for all commits. 
+
+Before you start writing code or submit a Pull Request, please read our [Contributing Guidelines](CONTRIBUTING.md) to ensure a smooth review process.
+
+---
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
