@@ -1,0 +1,10 @@
+{
+  "FLAVOR": "staging",
+  "BACKEND": "firebase",
+  "API_BASE_URL": "https://api-staging.example.com",
+  "APP_NAME": "MyApp Staging",
+  "SENTRY_DSN": "",
+  "ENABLE_CRASH_REPORTING": true,
+  "ENABLE_ANALYTICS": true,
+  "ENABLE_DEBUG_TOOLS": true
+}

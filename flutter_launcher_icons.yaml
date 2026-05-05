@@ -1,0 +1,44 @@
+# Per-flavor launcher icon configuration.
+# Run with: dart run flutter_launcher_icons
+#
+# Requires three source images at:
+#   assets/icons/launcher_dev.png
+#   assets/icons/launcher_staging.png
+#   assets/icons/launcher_prod.png
+# (1024x1024 PNG, no transparency for iOS)
+
+flutter_launcher_icons-dev:
+  flavor: dev
+  android: true
+  ios: true
+  image_path: "assets/icons/launcher_dev.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icons/launcher_dev.png"
+    background_color: "#FAFAFA"
+    theme_color: "#3D5AFE"
+
+flutter_launcher_icons-staging:
+  flavor: staging
+  android: true
+  ios: true
+  image_path: "assets/icons/launcher_staging.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icons/launcher_staging.png"
+    background_color: "#FAFAFA"
+    theme_color: "#3D5AFE"
+
+flutter_launcher_icons-prod:
+  flavor: prod
+  android: true
+  ios: true
+  image_path: "assets/icons/launcher_prod.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icons/launcher_prod.png"
+    background_color: "#FAFAFA"
+    theme_color: "#3D5AFE"

@@ -1,0 +1,38 @@
+{
+  "common": {
+    "appName": "Flutter Starter",
+    "ok": "OK",
+    "cancel": "Annulla",
+    "retry": "Riprova",
+    "loading": "Caricamento…",
+    "error": {
+      "generic": "Qualcosa è andato storto. Riprova.",
+      "network": "Nessuna connessione a internet.",
+      "notFound": "Non trovato.",
+      "unauthorized": "Accedi per continuare."
+    }
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Benvenuto in {appName}",
+    "getStarted": "Inizia"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Accedi",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Accedi",
+      "noAccount": "Non hai un account? Registrati",
+      "errors": {
+        "invalidCredentials": "Email o password non corretti.",
+        "userDisabled": "Questo account è stato disabilitato.",
+        "tooManyAttempts": "Troppi tentativi. Riprova più tardi."
+      }
+    },
+    "signUp": {
+      "title": "Crea account",
+      "submit": "Registrati"
+    }
+  }
+}

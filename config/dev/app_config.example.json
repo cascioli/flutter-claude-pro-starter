@@ -1,0 +1,10 @@
+{
+  "FLAVOR": "dev",
+  "BACKEND": "firebase",
+  "API_BASE_URL": "https://api-dev.example.com",
+  "APP_NAME": "MyApp Dev",
+  "SENTRY_DSN": "",
+  "ENABLE_CRASH_REPORTING": false,
+  "ENABLE_ANALYTICS": false,
+  "ENABLE_DEBUG_TOOLS": true
+}

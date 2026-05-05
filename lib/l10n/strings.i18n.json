@@ -1,0 +1,38 @@
+{
+  "common": {
+    "appName": "Flutter Starter",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "loading": "Loading…",
+    "error": {
+      "generic": "Something went wrong. Please try again.",
+      "network": "No internet connection.",
+      "notFound": "Not found.",
+      "unauthorized": "Please sign in to continue."
+    }
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to {appName}",
+    "getStarted": "Get started"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Sign in",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account? Sign up",
+      "errors": {
+        "invalidCredentials": "Email or password is incorrect.",
+        "userDisabled": "This account has been disabled.",
+        "tooManyAttempts": "Too many attempts. Try again later."
+      }
+    },
+    "signUp": {
+      "title": "Create account",
+      "submit": "Sign up"
+    }
+  }
+}

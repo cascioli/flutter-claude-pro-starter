@@ -1,0 +1,35 @@
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: "*.{dart}"
+      run: dart format --line-length 100 --set-exit-if-changed {staged_files}
+      stage_fixed: true
+    analyze:
+      glob: "*.{dart}"
+      run: dart analyze {staged_files}
+    secrets-scan:
+      run: bash scripts/secrets_scan.sh
+
+pre-push:
+  commands:
+    tests:
+      run: flutter test
+    block-main-push:
+      run: |
+        branch=$(git rev-parse --abbrev-ref HEAD)
+        if [[ "$branch" == "main" || "$branch" == "master" ]]; then
+          echo "🛑 Direct push to $branch is blocked. Use a feature branch + PR."
+          exit 1
+        fi
+
+commit-msg:
+  commands:
+    conventional:
+      run: |
+        # Conventional commits: feat|fix|chore|docs|refactor|test|perf|ci|build(...)?: msg
+        if ! grep -qE '^(feat|fix|chore|docs|refactor|test|perf|ci|build|style)(\(.+\))?: .+' "$1"; then
+          echo "🛑 Commit message must follow Conventional Commits."
+          echo "   Example: feat(auth): add biometric login"
+          exit 1
+        fi

@@ -1,0 +1,22 @@
+# Native splash screen config.
+# Run with: dart run flutter_native_splash:create
+#
+# Source: assets/icons/splash.png (transparent PNG, ~512x512).
+
+flutter_native_splash:
+  color: "#FAFAFA"
+  color_dark: "#121212"
+  image: "assets/icons/splash.png"
+  image_dark: "assets/icons/splash.png"
+
+  android_12:
+    color: "#FAFAFA"
+    color_dark: "#121212"
+    image: "assets/icons/splash.png"
+    image_dark: "assets/icons/splash.png"
+
+  web: false  # Web has its own loading; configure in web/index.html
+
+  fullscreen: false
+  android_gravity: center
+  ios_content_mode: center
