@@ -1,4 +1,5 @@
-# Flutter Professional Starter
+# 🚀 ClauDart Pro
+**The Secure Flutter-Claude-Pro-Starter Template**
 
 > A production-grade starter template for Flutter apps targeting **iOS, Android, and Web**, optimized for development with **Claude Code**.
 
