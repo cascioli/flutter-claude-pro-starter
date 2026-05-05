@@ -179,4 +179,4 @@ The skills do most of the heavy lifting. Don't ask Claude "create a new feature 
 
 ## License
 
-[Choose your license — MIT / Apache-2.0 / proprietary.]
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
